@@ -5,11 +5,12 @@ third_party {
     type: HOMEPAGE
     value: "https://dateutil.readthedocs.io/en/stable/#"
   }
-  url {
-    type: GIT
-    value: "https://github.com/dateutil/dateutil/"
+  identifier {
+    type: "Git"
+    value: "https://github.com/dateutil/dateutil.git"
+    version: "3ebfbe8385363d2f8a9fd9ff1b3857fbd5df7d5e"
+    closest_version: "2.8.0"
   }
-  version: "2.8.0"
   license_type: NOTICE
   last_upgrade_date {
     year: 2019
